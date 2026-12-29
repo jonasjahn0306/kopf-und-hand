@@ -1,7 +1,7 @@
 {
   "name": "Kopf & Hand",
   "short_name": "Kopf & Hand",
-  "description": "Kleine Übungen für Gedächtnis, Sprache und Handgeschicklichkeit — für Menschen nach einem Schlaganfall oder mit einer Demenzerkrankung. Ohne Zeitdruck und ohne Punkte.",
+  "description": "Kleine Denk- und Beschäftigungsspiele für Kopf und Hand — allein, mit Angehörigen oder in der Betreuung. Ohne Zeitdruck und ohne Punkte.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
